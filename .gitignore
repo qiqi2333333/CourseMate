@@ -6,8 +6,7 @@ __pycache__/
 logs/
 cache/
 
-# 上游便携版对照程序、本地 Tcl 运行库与发版产物（不随源码仓库提交）
-成品程序_V6.0.5/
+# 本地 Tcl 运行库与发版产物（不随源码仓库提交）
 tcl_runtime/
 dist/
 *.zip
