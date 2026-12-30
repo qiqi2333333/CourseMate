@@ -1,0 +1,13 @@
+﻿# 课伴 CourseMate 依赖
+# 安装: pip install -r requirements.txt
+# 浏览器: 安装后执行 playwright install chromium（或复用系统 Edge/Chrome）
+
+playwright>=1.40.0
+customtkinter>=5.2.0,<6
+PyAutoGUI>=0.9.53
+requests>=2.28.0
+Pillow>=9.0.0
+colorama>=0.4.6
+fonttools>=4.0.0
+numpy>=1.24.0
+pycryptodome>=3.18.0
